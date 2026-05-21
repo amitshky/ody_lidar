@@ -1,4 +1,4 @@
-# ODY_LIDAR
+# ody_lidar
 
 ## Configuration
 - Check rplidar's serial-port

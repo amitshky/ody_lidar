@@ -5,3 +5,4 @@ install/
 log/
 
 compile_commands.json
+session.vim
