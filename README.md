@@ -10,6 +10,10 @@ ls -l /dev |grep ttyUSB
 ```sh
 sudo chmod 666 /dev/ttyUSB0
 ```
+- or, add your user to `dialout` group
+```sh
+sudo usermod -aG dialout $USER
+```
 
 ## References
 - [LIDAR drivers](https://github.com/slamtec/sllidar_ros2)
