@@ -12,6 +12,7 @@ RUN apt-get update && apt-get install -y \
     ros-jazzy-rmw-cyclonedds-cpp \
     ros-jazzy-ros2-control \
     ros-jazzy-ros2-controllers \
+    ros-jazzy-rqt \
     ros-jazzy-twist-mux \
     ros-jazzy-webots-ros2 \
     ros-jazzy-webots-ros2-driver \
